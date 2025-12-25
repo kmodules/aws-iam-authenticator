@@ -3,12 +3,12 @@ module sigs.k8s.io/aws-iam-authenticator/tests/integration
 go 1.16
 
 require (
-	github.com/aws/aws-sdk-go v1.44.107
-	github.com/prometheus/client_golang v1.11.0
-	github.com/sirupsen/logrus v1.8.1
-	k8s.io/api v0.22.1
-	k8s.io/apimachinery v0.22.1
-	k8s.io/client-go v0.22.1
+	github.com/aws/aws-sdk-go v1.44.171
+	github.com/prometheus/client_golang v1.12.1
+	github.com/sirupsen/logrus v1.8.3
+	k8s.io/api v0.25.2
+	k8s.io/apimachinery v0.25.2
+	k8s.io/client-go v0.25.2
 	k8s.io/kubernetes v1.22.1
 	sigs.k8s.io/aws-iam-authenticator v0.0.0-00010101000000-000000000000
 )
